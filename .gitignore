@@ -5,8 +5,6 @@ dist-ssr/
 *.local
 
 # Environment
-.env
-.env.*
 !.env.example
 
 # Logs
@@ -16,7 +14,6 @@ yarn-error.log*
 pnpm-debug.log*
 
 # Editor
-.vscode/
 .idea/
 *.suo
 *.ntvs*
@@ -27,3 +24,7 @@ pnpm-debug.log*
 # OS
 .DS_Store
 Thumbs.db
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
